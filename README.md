@@ -208,4 +208,4 @@ python main.py
 
 ---
 
-© 2026 Cody Michael Allison. All rights reserved.
+© 2026 Cody Michael Allison. Licensed under the GNU General Public License, version 3.0 (GPL-3.0-only); see `LICENSE`.
